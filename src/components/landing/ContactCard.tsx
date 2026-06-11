@@ -30,6 +30,15 @@ export function ContactCard() {
       <div className="mt-8 space-y-2">
         <p className="text-lg font-semibold text-white">{contact.name}</p>
         <p className="text-sky-400">{contact.email}</p>
+        <a
+          href={contact.portfolio}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1 text-sm font-medium text-sky-400 transition-colors hover:text-sky-300"
+        >
+          {t.contact.portfolio}
+          <span aria-hidden>↗</span>
+        </a>
       </div>
     </div>
   );

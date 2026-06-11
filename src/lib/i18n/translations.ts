@@ -71,6 +71,7 @@ export const translations = {
       automationLabel: "Automatyzacja AI:",
       automationHint:
         "jaki proces chcesz usprawnić — np. obsługa zapytań, raporty, integracja z e-mailem lub CRM.",
+      portfolio: "Zobacz moje projekty",
     },
     footer: "Strony www i automatyzacja AI",
     language: {
@@ -150,6 +151,7 @@ export const translations = {
       automationLabel: "AI automation:",
       automationHint:
         "which process you want to improve — e.g. handling inquiries, reports, integration with email or a CRM.",
+      portfolio: "View my projects",
     },
     footer: "Websites & AI automation",
     language: {
